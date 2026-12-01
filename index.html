@@ -402,6 +402,17 @@ if (dellNow) {
   const d=dellNow.querySelectorAll('.detail-grid p');
   d[2].textContent='Maximum $300 regular-session limit at $265.00 or better through Dec 2. DELL traded no lower than $324.26 and closed $328.40 on Nov 30, so no fill exists.';
 }
+const latestPaperMarks = {
+  '41':'$300 filled in the Nov 25 opening auction at an effective $55.0275 after 5 bp costs for 5.4518 units. The position is marked at the verified Nov 30 close of $67.03 for $365.44.',
+  '40':'The $275 limit traded through Nov 20. A $300 paper position filled at an effective $275.1375 after 5 bp costs for 1.0904 units and is marked at the verified Nov 30 close of $270.54 for $294.99.',
+  '38':'$300 filled in the Nov 17 opening auction at an effective $118.31913 after 5 bp costs, for 2.5355 units. The position is marked at the verified Nov 30 close of $128.59 for $326.04.',
+  '37':'$300 filled in the Nov 16 opening auction at an effective $158.169045 after 5 bp costs, for 1.8967 units. The position is marked at the verified Nov 30 close of $150.27 for $285.02, only $0.77 above its $149.50 daily-close exit.',
+  '33':'$300 filled in the Nov 16 opening auction at an effective $7.0035 after 5 bp costs, for 42.8357 units. The position is marked at the verified Nov 30 close of $7.30 for $312.70.'
+};
+for (const [idx,copy] of Object.entries(latestPaperMarks)) {
+  const card=cardsByIndex.get(idx);
+  if (card) card.querySelectorAll('.detail-grid p')[2].textContent=copy;
+}
 const vrtxNow = cardsByIndex.get('45');
 if (vrtxNow) {
   const d=vrtxNow.querySelectorAll('.detail-grid p');
