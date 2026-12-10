@@ -529,12 +529,12 @@ document.querySelectorAll('.filter').forEach((button) => {
   });
 });
 
-const ttmiNow = cardsByIndex.get('41');
-if (ttmiNow) {
-  ttmiNow.dataset.stage='closed';
-  const stage=ttmiNow.querySelector('.stage'); if(stage){stage.textContent='Closed'; stage.className='stage closed';}
-  const entry=ttmiNow.querySelector('.entry'); if(entry){entry.textContent='EXITED 12/8'; entry.className='entry wait';}
-  const d=ttmiNow.querySelectorAll('.detail-grid p');
+const ttmiExitNow = cardsByIndex.get('41');
+if (ttmiExitNow) {
+  ttmiExitNow.dataset.stage='closed';
+  const stage=ttmiExitNow.querySelector('.stage'); if(stage){stage.textContent='Closed'; stage.className='stage closed';}
+  const entry=ttmiExitNow.querySelector('.entry'); if(entry){entry.textContent='EXITED 12/8'; entry.className='entry wait';}
+  const d=ttmiExitNow.querySelectorAll('.detail-grid p');
   if(d[2]) d[2].textContent='The full paper position exited at the verified Dec 8 opening auction of $61.42 less 5 bp, an effective $61.38929.';
   if(d[3]) d[3].textContent='Position closed. Realized value was $334.68 and realized P&L was +$34.68. The frozen initial prediction is unchanged.';
 }
