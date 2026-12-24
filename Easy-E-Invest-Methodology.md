@@ -10,7 +10,7 @@ An interesting event is not automatically a trade. The process may make a small 
 
 1. Predict the economic variable, direction, mechanism and horizon before selecting an instrument.
 2. Separate observed facts from forecasts, source opinion and promotional language.
-3. Prefer primary records for material facts and use independent reporting for context or confirmation.
+3. Prefer primary records to validate material facts. News and promotional coverage can trigger research or provide context, but cannot independently confirm a thesis.
 4. Search actively for the strongest contradiction, implementation risk and already-priced risk.
 5. Separate thesis confidence from trading edge and entry quality.
 6. Preserve stable thesis IDs, frozen initial predictions, paper-trade history and source links. Never rewrite history after the outcome is known.
@@ -121,12 +121,19 @@ When a user may act manually with a market order, use the label ACTIONABLE NOW o
 
 If there is no new action and no material portfolio change, log the run and remain silent. If an operational failure prevents execution or publication, report it briefly and specifically.
 
+## Authoritative Files and Dashboard Publication
+
+Keep the existing schedule and use the in-place Library files `Easy-E-Invest-Methodology.md` and `Easy-E-Invest-Thesis-Ledger.xlsx`. Preserve the workbook's formulas, formatting, original thesis IDs, frozen predictions, evidence and trade history. Send qualifying mail only through the connected Gmail account to `john.cosentino@gmail.com`.
+
+After saving the ledger on each run, fetch the current `main` files in `john-cosentino/easy-e-invest-dashboard`. Update only the affected dashboard data: as-of date, stages, confidence, trading edge, entry decisions, evidence, review dates, source links, paper results and scan history. Preserve design, navigation, accessibility, interactions, download links and history. Keep energy, 2026 midterms and Motley Fool visually distinct; publish Motley Fool hypotheses only after ledger entry and label the source as a trigger, not evidence. Use the just-saved authoritative files for the repository downloads. Commit only when content changes. Let Render auto-deploy; never trigger a second deployment manually. Verify the deployed commit in workspace `tea-d9c0boe7r5hc73blktjg` and record and report any publication failure without calling the site current.
+
 ## Control and Safety
 
 This methodology authorizes research, ledger and dashboard updates, and simulated paper decisions only. It does not authorize real orders, brokerage access or capital deployment. Any real-money execution requires separate explicit authorization and safeguards including available-capital rules, position limits, loss limits, audit logging and failure controls.
 
 ## Version History
 
+- Version 2.2, December 24, 2026: Documented the existing authoritative-file, Gmail and dashboard publication requirements from the October 14 directive; clarified that news cannot independently confirm a thesis. No change to schedule, capital rules, frozen predictions or historical records.
 - Version 2.1, October 17, 2026: Added executable-alert discipline after the user chose manual market orders: ACTIONABLE NOW requires a fresh regular-session price and acceptable risk/reward, stale or closed-market setups are not actionable, and missed entries must not become chase recommendations.
 - Version 2.0, October 15, 2026: Implemented the October 14 revised directive: broad independent discovery, minimum outside-watchlist research allocation, explicit paper-entry/pending-order/rejection decisions, fill integrity, rejected-candidate and benchmark tracking, concise conditional email reporting, and preservation of all historical records.
 - Version 1.0, September 11, 2026: Consolidated the project methodology, formalized Entry Window rules, expanded USAspending materiality tests, and established outcome scoring and recurring-run requirements.
